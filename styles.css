@@ -1,0 +1,7 @@
+/* Hide difficulty labels */
+
+.text-difficulty-easy,
+.text-difficulty-medium,
+.text-difficulty-hard {
+    display: none !important;
+}
